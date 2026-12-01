@@ -10,7 +10,7 @@ Ich baue KI-Workflows, die echte Büroarbeit abnehmen: Belege prüfen, Bestellun
 
 [![Belegabgleich in drei Schritten: Auftragsbestätigung, Abweichungsliste, Messung an 20 Bestätigungen](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/belegabgleich/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/belegabgleich)
 
-### [Bestellerfassung](https://github.com/eliasr58/n8n-production/tree/main/workflows/bestellerfassung) · 94 automatische Tests
+### [Bestellerfassung](https://github.com/eliasr58/n8n-production/tree/main/workflows/bestellerfassung) · 111 automatische Tests
 
 [![Bestellerfassung in drei Schritten: Bestellung als PDF, Ergebnis als Excel-Datei, Gründe für PRÜFEN](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/bestellerfassung/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/bestellerfassung)
 
