@@ -1,10 +1,18 @@
 # Elias Röhrner
 
-Ich baue KI-Workflows, die echte Büroarbeit abnehmen: Rechnungen abgleichen, Mails einordnen, Antworten vorbereiten. Mit n8n und Claude, auf einem Server, den ich selbst betreibe.
+Ich baue KI-Workflows, die echte Büroarbeit abnehmen: Belege prüfen, Bestellungen erfassen, Rechnungen nachfassen, Antworten vorbereiten. Mit n8n und Claude, auf einem Server, den ich selbst betreibe.
 
 **Das Prinzip:** Die KI bereitet vor, ein Mensch oder fester Code entscheidet. Nichts geht ungeprüft an Kunden raus.
 
 ## Projekte
+
+### [Belegabgleich](https://github.com/eliasr58/n8n-production/tree/main/workflows/belegabgleich) · 74 automatische Tests · 16 von 16 Abweichungen gefunden
+
+[![Belegabgleich in drei Schritten: Auftragsbestätigung, Abweichungsliste, Messung an 20 Bestätigungen](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/belegabgleich/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/belegabgleich)
+
+### [Bestellerfassung](https://github.com/eliasr58/n8n-production/tree/main/workflows/bestellerfassung) · 94 automatische Tests
+
+[![Bestellerfassung in drei Schritten: Bestellung als PDF, Ergebnis als Excel-Datei, Gründe für PRÜFEN](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/bestellerfassung/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/bestellerfassung)
 
 ### [Mahnlauf](https://github.com/eliasr58/n8n-production/tree/main/workflows/mahnlauf) · 225 automatische Tests
 
