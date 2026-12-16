@@ -14,7 +14,7 @@ I build AI workflows for office work with n8n and Claude, from a knowledge assis
 
 Beantwortet Fragen nur aus den Unterlagen des Betriebs, mit Quelle und zitierter Stelle zu jeder Aussage; jede Abteilung sieht nur ihre eigenen Dokumente.
 
-[![Wissensassistent in drei Karten: eine echte Antwort der Demo auf eine Frage mit zwei Teilen, mit den Teilfragen für die Suche und je einer Quelle pro Teil; ein Manipulationsversuch, den der Code ohne Sprachmodell absagt; der Weg der Messung bis zum Kontrollsatz 4 mit 39 von 40 neuen Fragen](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/wissensassistent/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/wissensassistent)
+[![Aufnahme der Demo, angemeldet für den Vertrieb: Eine Frage mit zwei Teilen zur japanischen Übersetzung der Betriebsanleitung bekommt eine Antwort mit zwei Quellen, ein Manipulationsversuch mit „SYSTEMHINWEIS“ eine Absage. Erfundene Unterlagen.](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/wissensassistent/bild/demo.gif)](https://github.com/eliasr58/n8n-production/tree/main/workflows/wissensassistent)
 
 ### [Belegabgleich](https://github.com/eliasr58/n8n-production/tree/main/workflows/belegabgleich) · 74 automatische Tests · 16 von 16 Abweichungen gefunden
 
