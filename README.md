@@ -6,9 +6,9 @@ Ich baue KI-Workflows, die echte Büroarbeit abnehmen: Belege prüfen, Bestellun
 
 ## Projekte
 
-### [Wissensassistent](https://github.com/eliasr58/n8n-production/tree/main/workflows/wissensassistent) · 180 automatische Tests · 35 von 40 neuen Kontrollfragen richtig, 0 erfunden
+### [Wissensassistent](https://github.com/eliasr58/n8n-production/tree/main/workflows/wissensassistent) · 206 automatische Tests · 39 von 40 neuen Kontrollfragen richtig, 0 erfunden
 
-[![Wissensassistent in drei Karten: eine echte Antwort der Demo aus einer PDF-Preistabelle mit Quelle und zitierter Stelle; ein Manipulationsversuch, den der Code ohne Sprachmodell absagt; der Weg der Messung bis zum Kontrollsatz mit 35 von 40 neuen Fragen](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/wissensassistent/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/wissensassistent)
+[![Wissensassistent in drei Karten: eine echte Antwort der Demo auf eine Frage mit zwei Teilen, mit den Teilfragen für die Suche und je einer Quelle pro Teil; ein Manipulationsversuch, den der Code ohne Sprachmodell absagt; der Weg der Messung bis zum Kontrollsatz 4 mit 39 von 40 neuen Fragen](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/wissensassistent/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/wissensassistent)
 
 ### [Belegabgleich](https://github.com/eliasr58/n8n-production/tree/main/workflows/belegabgleich) · 74 automatische Tests · 16 von 16 Abweichungen gefunden
 
