@@ -4,6 +4,8 @@ Ich baue KI-Workflows, die echte Büroarbeit abnehmen: Belege prüfen, Bestellun
 
 **Das Prinzip:** Die KI bereitet vor, ein Mensch oder fester Code entscheidet. Nichts geht ungeprüft an Kunden raus.
 
+I build AI workflows for office work with n8n and Claude, from a knowledge assistant with RAG on pgvector to order checks and dunning runs, and I run the server they live on. Everything shown here is measured and tested, and every number comes from those measurements.
+
 [kontakt@roehrner.eu](mailto:kontakt@roehrner.eu) · [LinkedIn](https://www.linkedin.com/in/elias-roehrner/) · [roehrner.eu](https://roehrner.eu)
 
 ## Projekte
@@ -26,23 +28,11 @@ Liest Bestellungen aus PDF oder Scan, prüft jede Position gegen die Artikellist
 
 [![Bestellerfassung in drei Schritten: Bestellung als PDF, Ergebnis als Excel-Datei, Gründe für PRÜFEN](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/bestellerfassung/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/bestellerfassung)
 
-### [Mahnlauf](https://github.com/eliasr58/n8n-production/tree/main/workflows/mahnlauf) · 225 automatische Tests
+### Weitere Workflows
 
-Gleicht offene Rechnungen mit dem Kontoauszug ab und mahnt stufenweise, erst nach Freigabe.
-
-[![Mahnlauf in drei Schritten: offene Rechnungen, Erinnerung aus fester Textvorlage, Bericht an den Betrieb](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/mahnlauf/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/mahnlauf)
-
-### [Bewertungsantworten](https://github.com/eliasr58/n8n-production/tree/main/workflows/bewertungsantworten) · 170 automatische Tests
-
-Claude entwirft Antworten auf Online-Bewertungen, Code prüft, veröffentlicht wird nur Freigegebenes.
-
-[![Bewertungsantworten in drei Schritten: neue Bewertungen, Vorschlag der KI, Prüfung im Code](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/bewertungsantworten/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/bewertungsantworten)
-
-### [Wartungserinnerung](https://github.com/eliasr58/n8n-production/tree/main/workflows/wartungserinnerung) · 160 automatische Tests
-
-Schreibt Kunden vor der fälligen Wartung an, Claude ordnet die Antworten ein.
-
-[![Wartungserinnerung in drei Schritten: Anlagen der Kunden, Angebot aus fester Textvorlage, Einordnung der Antworten](https://raw.githubusercontent.com/eliasr58/n8n-production/main/workflows/wartungserinnerung/bild/ergebnis.png)](https://github.com/eliasr58/n8n-production/tree/main/workflows/wartungserinnerung)
+- **[Mahnlauf](https://github.com/eliasr58/n8n-production/tree/main/workflows/mahnlauf):** Gleicht offene Rechnungen mit dem Kontoauszug ab und mahnt stufenweise, erst nach Freigabe. 225 automatische Tests.
+- **[Wartungserinnerung](https://github.com/eliasr58/n8n-production/tree/main/workflows/wartungserinnerung):** Schreibt Kunden vor der fälligen Wartung an, Claude ordnet die Antworten ein. 160 automatische Tests.
+- **[Bewertungsantworten](https://github.com/eliasr58/n8n-production/tree/main/workflows/bewertungsantworten):** Claude entwirft Antworten auf Online-Bewertungen, Code prüft, veröffentlicht wird nur Freigegebenes. 170 automatische Tests.
 
 ### Außerdem
 
